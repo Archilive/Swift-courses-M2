@@ -131,6 +131,13 @@ func execTP1() {
     } while choice != 6
   }
 
+  func exportToCSV(_ movies: [(title: String, year: Int, rating: Double, genre: String)]) -> String {
+    var csv = "Title,Year,Rating,Genre\n"
+    for movie in movies {
+      csv += "\"\(movie.title)\",\(movie.year),\(movie.rating),\"\(movie.genre)\"\n"
+    }
+    return csv 
+  }
 
   print("All Movies:")
   for movie in movies {
@@ -205,5 +212,11 @@ func execTP1() {
     }
   }
 
+  print("\nExporting to CSV...")
+  print(exportToCSV(movies))
+  
   runApp()
+
+  saveCSV(movies, to: "movies.csv")
+
 }
