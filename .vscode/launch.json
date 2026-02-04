@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:Swift-courses-M2}",
+      "name": "Debug Swift-courses-M2",
+      "target": "Swift-courses-M2",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug Swift-courses-M2"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:Swift-courses-M2}",
+      "name": "Release Swift-courses-M2",
+      "target": "Swift-courses-M2",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release Swift-courses-M2"
+    }
+  ]
+}
